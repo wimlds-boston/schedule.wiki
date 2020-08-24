@@ -1,4 +1,5 @@
 ## December 2020
+#### Hailey James-Sorenson: Detecting Document Manipulation
 
 ## November 2020
 #### Dr. Olga Stoddard: Strength in Numbers: A Field Experiment in Gender, Influence, and Group Dynamics
