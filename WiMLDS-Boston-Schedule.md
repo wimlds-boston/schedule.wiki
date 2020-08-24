@@ -1,0 +1,53 @@
+## December 2020
+
+## November 2020
+#### Dr. Olga Stoddard: Strength in Numbers: A Field Experiment in Gender, Influence, and Group Dynamics
+* [Paper](https://economics.byu.edu/00000173-06a6-dd2a-a17f-f6ae9d5b0000/strength-in-numbers)
+
+## October 2020
+#### Dr. Sara Stoudt
+
+## September 2020
+
+## August 2020
+#### Lauren Chambers: Data Analysis & Political Advocacy at the ACLU
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/272484399/)
+
+## July 2020
+#### Tara Chiatovich: WiMLDS + Boston EdTech: Predicting Students' Year End Assessment Scores
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/272024609/)
+
+## February 2020
+#### Kira Tebbe: Effective Data Visualization Workshop
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/268482370/)
+
+## January 2020
+#### Teresa Borcuch: How Coding Challenges Are Used to Hire Data Scientists
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/267908970/)
+
+## December 2019
+#### NeurIPS Satellite Meetup
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/266895753/)
+
+## November 2019
+#### Dr. Francesca Dominici: How Data Science Can Tackle Climate Change
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/266139597/)
+
+## September 2019
+#### WiMLDS and R-Ladies Boston Data Visualization Challenge
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/264646073/)
+
+## July 2019
+#### Dr. Hima Lakkaraju: Using Machine Learning for High Stakes Decision Making
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/262613371/)
+
+## May 2019
+#### Peer-Led Tutorials Night: Let's Get Coding!
+* [Code](https://github.com/wimlds-boston/meetup-2)
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/260570827/)
+
+## March 2019
+#### First Meetup and Lightning Talks
+* [Code](https://github.com/wimlds-boston/meetup-1)
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/259304713/)
+
