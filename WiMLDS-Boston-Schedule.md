@@ -21,6 +21,7 @@
 ## February 2020
 #### Kira Tebbe: Effective Data Visualization Workshop
 * [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/268482370/)
+* [Presentation](https://github.com/ktebbe/DataViz/)
 
 ## January 2020
 #### Teresa Borcuch: How Coding Challenges Are Used to Hire Data Scientists
