@@ -11,8 +11,6 @@
 ## October 2020
 #### Dr. Sara Stoudt
 
-## September 2020
-
 ## August 2020
 #### Lauren Chambers: Data Analysis & Political Advocacy at the ACLU
 * [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/272484399/)
