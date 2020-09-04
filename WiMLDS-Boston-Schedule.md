@@ -1,5 +1,5 @@
 ## January 2021
-### Dr. Jackie Ng Lang: Network Analysis
+#### Dr. Jackie Ng Lang: Network Analysis
 
 ## December 2020
 #### Hailey James-Sorenson: Detecting Document Manipulation
