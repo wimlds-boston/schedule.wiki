@@ -10,6 +10,7 @@
 
 ## October 2020
 #### Dr. Sara Stoudt
+* October 29
 
 ## August 2020
 #### Lauren Chambers: Data Analysis & Political Advocacy at the ACLU
