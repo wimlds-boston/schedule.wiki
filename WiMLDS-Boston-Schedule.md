@@ -1,16 +1,16 @@
-## January 2021
-#### Dr. Jackie Ng Lang: Network Analysis
-
-## December 2020
-#### Hailey James-Sorenson: Detecting Document Manipulation
-
-## November 2020
+## February 2021
 #### Dr. Olga Stoddard: Strength in Numbers: A Field Experiment in Gender, Influence, and Group Dynamics
 * [Paper](https://economics.byu.edu/00000173-06a6-dd2a-a17f-f6ae9d5b0000/strength-in-numbers)
 
+## January 2021
+#### Dr. Jackie Ng Lang: Network Analysis
+
+## January 2021
+#### Hailey James-Sorenson: Detecting Document Manipulation
+
 ## October 2020
 #### Dr. Sara Stoudt
-* October 29
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/273999191/)
 
 ## August 2020
 #### Lauren Chambers: Data Analysis & Political Advocacy at the ACLU
