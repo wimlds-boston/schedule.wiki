@@ -1,12 +1,14 @@
-## February 2021
+## March 2021
 #### Dr. Olga Stoddard: Strength in Numbers: A Field Experiment in Gender, Influence, and Group Dynamics
 * [Paper](https://economics.byu.edu/00000173-06a6-dd2a-a17f-f6ae9d5b0000/strength-in-numbers)
 
-## January 2021
+## February 2021
 #### Dr. Jackie Ng Lang: Network Analysis
 
 ## January 2021
-#### Hailey James-Sorenson: Detecting Document Manipulation
+#### Hailey James-Sorenson: Computer Vision Methods for Forgery Detection
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/275511739/)
+* [Paper](https://arxiv.org/abs/2009.05158)
 
 ## October 2020
 #### Dr. Sara Stoudt
