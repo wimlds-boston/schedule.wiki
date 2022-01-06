@@ -9,7 +9,7 @@
 
 ## February 2021
 #### Dr. Jackie Ng Lang: Network Analysis
-*[Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/276067838/)
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/276067838/)
 
 ## January 2021
 #### Hailey James-Sorenson: Computer Vision Methods for Forgery Detection
