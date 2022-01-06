@@ -1,9 +1,15 @@
+## May 2021
+#### Dr. Lisa Tagliaferri: How To Scrape Web Pages with Python's Beautiful Soup
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/277880206/)
+
 ## March 2021
 #### Dr. Olga Stoddard: Strength in Numbers: A Field Experiment in Gender, Influence, and Group Dynamics
+* [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/276794294/)
 * [Paper](https://economics.byu.edu/00000173-06a6-dd2a-a17f-f6ae9d5b0000/strength-in-numbers)
 
 ## February 2021
 #### Dr. Jackie Ng Lang: Network Analysis
+*[Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/276067838/)
 
 ## January 2021
 #### Hailey James-Sorenson: Computer Vision Methods for Forgery Detection
