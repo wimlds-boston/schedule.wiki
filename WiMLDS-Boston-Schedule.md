@@ -1,4 +1,4 @@
-## May 2022
+## September 2022
 #### Elsie Lee-Robbins: Introduction to Storytelling with Data
 * [Meetup](https://www.meetup.com/boston-women-in-machine-learning-and-data-science/events/288583663/)
 
