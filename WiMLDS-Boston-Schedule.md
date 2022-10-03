@@ -29,7 +29,7 @@
 * [Paper](https://arxiv.org/abs/2009.05158)
 
 ## October 2020
-#### Dr. Sara Stoudt
+#### Dr. Sara Stoudt: Joint Species Distribution Models: Walking the walk or just talking the talk?
 * [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/273999191/)
 
 ## August 2020
