@@ -1,3 +1,15 @@
+## May 2022
+#### Elsie Lee-Robbins: Introduction to Storytelling with Data
+* [Meetup](https://www.meetup.com/boston-women-in-machine-learning-and-data-science/events/288583663/)
+
+## May 2022
+#### Ellie Young: Knowledge Graphs for Sustainability
+* [Meetup](https://www.meetup.com/boston-women-in-machine-learning-and-data-science/events/285378745/)
+
+## April 2022
+#### Growing Your Career with Sarah Rich, Myrtille Genot, Carys Mills, Camillia Smith Barnes, and Sushmita V Gopalan
+* [Meetup](https://www.meetup.com/boston-women-in-machine-learning-and-data-science/events/285104795/)
+
 ## May 2021
 #### Dr. Lisa Tagliaferri: How To Scrape Web Pages with Python's Beautiful Soup
 * [Meetup](https://www.meetup.com/Boston-Women-in-Machine-Learning-and-Data-Science/events/277880206/)
